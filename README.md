@@ -1,4 +1,4 @@
-Trata-se de uma página de anúncio do evento em Pernambuco em comemoração ao 20º aniversário do álbum do Arctic Monkeys. 
+Trata-se de uma página de anúncio do evento fictício em Pernambuco em comemoração ao 20º aniversário do álbum do Arctic Monkeys. 
 O projeto consiste em uma estética inspirada na capa original do disco, combinando fundo escuro com destaques em amarelo, rosa e branco. 
 No HTML, optei por seções com âncoras internas, listas ordenadas/não ordenadas para setlist, e uma tabela para a programação do evento intuitivas para o leitor. 
 E no CSS, escolhi fontes para reforçar a identidade visual do álbum, e efeitos sutis de elevação no :hover e rolagem suave (scroll-behavior: smooth) para completar a experiência da página.
